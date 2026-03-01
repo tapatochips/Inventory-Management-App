@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "com.inventory.app-debug-4:/xml_data_extraction_rules.xml.flat",
+        "source": "com.inventory.app-main-6:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/layout_activity_login.xml.flat",
+        "source": "com.inventory.app-main-6:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_bg_icon_circle_success.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/bg_icon_circle_success.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_event.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_event.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/layout_dialog_add_item.xml.flat",
+        "source": "com.inventory.app-main-6:/layout/dialog_add_item.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_inventory_logo.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_inventory_logo.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_warning.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/layout_activity_sms_settings.xml.flat",
+        "source": "com.inventory.app-main-6:/layout/activity_sms_settings.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_logout.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_bg_icon_circle_warning.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/bg_icon_circle_warning.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_notifications.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_notifications.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_info.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_goal.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_goal.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_settings.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_bg_low_stock_badge.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/bg_low_stock_badge.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_person.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.inventory.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_sms.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_sms.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_send.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_send.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/xml_backup_rules.xml.flat",
+        "source": "com.inventory.app-main-6:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_check_circle.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_phone.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_delete.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/layout_item_inventory_row.xml.flat",
+        "source": "com.inventory.app-main-6:/layout/item_inventory_row.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/menu_menu_main.xml.flat",
+        "source": "com.inventory.app-main-6:/menu/menu_main.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_add.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_ic_lock.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_bg_delete_button_ripple.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/bg_delete_button_ripple.xml"
+    },
+    {
+        "merged": "com.inventory.app-debug-4:/drawable_bg_icon_circle_primary.xml.flat",
+        "source": "com.inventory.app-main-6:/drawable/bg_icon_circle_primary.xml"
+    }
+]

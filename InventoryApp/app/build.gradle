@@ -1,0 +1,103 @@
+/**
+ * App-level build.gradle for Inventory Manager
+ * 
+ * This file configures:
+ * - Android SDK versions
+ * - Application ID and version
+ * - Dependencies for UI, database, and utilities
+ * - Java compilation options
+ */
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    // Unique application namespace (package name)
+    namespace 'com.inventory.app'
+    
+    // SDK version to compile against
+    compileSdk 34
+
+    defaultConfig {
+        // Unique application identifier on Google Play
+        applicationId "com.inventory.app"
+        
+        // Minimum Android version supported (Android 7.0 Nougat)
+        minSdk 24
+        
+        // Target SDK version (Android 14)
+        targetSdk 34
+        
+        // Version information for app updates
+        versionCode 1
+        versionName "1.0"
+
+        // Test runner for instrumented tests
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            // Disable code shrinking for easier debugging
+            // Enable for production releases
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    
+    // Java 8 compatibility for lambda expressions and method references
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // ==================== AndroidX Core Libraries ====================
+    
+    // AppCompat - backwards-compatible versions of Android components
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    
+    // Core KTX - Kotlin extensions (used by some AndroidX libraries)
+    implementation 'androidx.core:core-ktx:1.12.0'
+    
+    // ConstraintLayout - flexible layout system
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    
+    // ==================== Material Design Components ====================
+    
+    // Material Design 3 components (buttons, cards, text fields, etc.)
+    implementation 'com.google.android.material:material:1.11.0'
+    
+    // ==================== RecyclerView for Data Grid ====================
+    
+    // RecyclerView - efficient scrolling list/grid display
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    
+    // ==================== CardView for Card Layouts ====================
+    
+    // CardView - Material Design card containers
+    implementation 'androidx.cardview:cardview:1.0.0'
+    
+    // ==================== CoordinatorLayout ====================
+    
+    // CoordinatorLayout - coordinates animations between child views
+    implementation 'androidx.coordinatorlayout:coordinatorlayout:1.2.0'
+    
+    // ==================== Activity Result API ====================
+    
+    // Modern permission handling with ActivityResultLauncher
+    implementation 'androidx.activity:activity:1.8.2'
+    
+    // ==================== Testing Dependencies ====================
+    
+    // JUnit for unit testing
+    testImplementation 'junit:junit:4.13.2'
+    
+    // AndroidX Test extensions
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    
+    // Espresso for UI testing
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}

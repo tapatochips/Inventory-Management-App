@@ -1,0 +1,14 @@
+/**
+ * Root-level build.gradle for Inventory Manager
+ *
+ * This file declares the Android Gradle Plugin version used by the project.
+ * The actual app configuration lives in app/build.gradle.
+ */
+
+plugins {
+    // Android application plugin - version must match your Android Studio / AGP version
+    // If you're on Android Studio Hedgehog (2023.1.1), use 8.2.x
+    // If you're on Android Studio Iguana  (2024.1.1), use 8.3.x
+    // Adjust version below to match what Android Studio installed for you.
+    id 'com.android.application' version '8.13.2' apply false
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!--
+        All files and databases are excluded from cloud backup by default.
+        To explicitly include a file or database, use the <include> tag.
+        <include domain="file" path="my_file.txt"/>
+        <include domain="database" path="my_database.db"/>
+        -->
+        <exclude domain="root" />
+        <exclude domain="file" />
+        <exclude domain="database" />
+        <exclude domain="sharedpref" />
+        <exclude domain="external" />
+    </cloud-backup>
+</data-extraction-rules>

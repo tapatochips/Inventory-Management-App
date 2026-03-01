@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_primary">#F8FAFC</color>
+    <color name="background_secondary">#F1F5F9</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="error">#EF4444</color>
+    <color name="error_light">#FEE2E2</color>
+    <color name="header_background">#E2E8F0</color>
+    <color name="info_background">#EEF2FF</color>
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#4338CA</color>
+    <color name="primary_light">#818CF8</color>
+    <color name="ripple">#1A4F46E5</color>
+    <color name="secondary">#8B5CF6</color>
+    <color name="success">#10B981</color>
+    <color name="success_light">#D1FAE5</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_light">#FEF3C7</color>
+    <string name="account_created">Account created successfully!</string>
+    <string name="account_exists">Username already exists</string>
+    <string name="add_item">Add Item</string>
+    <string name="add_item_instruction">Enter the details for your inventory item</string>
+    <string name="add_new_item">Add New Item</string>
+    <string name="app_logo_description">Inventory Manager Logo</string>
+    <string name="app_name">Inventory Manager</string>
+    <string name="btn_create_account">Create New Account</string>
+    <string name="btn_login">Sign In</string>
+    <string name="cancel">Cancel</string>
+    <string name="check_stock">Check Low Stock</string>
+    <string name="delete">Delete</string>
+    <string name="delete_confirmation_message">Are you sure you want to delete \"%1$s\"? This action cannot be undone.</string>
+    <string name="delete_confirmation_title">Delete Item?</string>
+    <string name="delete_item">Delete item</string>
+    <string name="edit_item">Edit Item</string>
+    <string name="empty_fields">Please fill in all fields</string>
+    <string name="empty_inventory">Empty inventory</string>
+    <string name="empty_inventory_message">Tap the + button below to add your first inventory item</string>
+    <string name="empty_inventory_title">No Items Yet</string>
+    <string name="enter_phone_number">Please enter a phone number first</string>
+    <string name="goal_reached">Goal Reached</string>
+    <string name="goal_reached_desc">Celebrate reaching your targets</string>
+    <string name="grant_permission">Grant SMS Permission</string>
+    <string name="header_action">Action</string>
+    <string name="header_item_name">Item</string>
+    <string name="header_price">Price</string>
+    <string name="header_quantity">Qty</string>
+    <string name="hint_description">Description (optional)</string>
+    <string name="hint_item_name">Item Name</string>
+    <string name="hint_low_stock_threshold">Low Stock Alert Threshold</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_phone_number">Phone Number</string>
+    <string name="hint_price">Price</string>
+    <string name="hint_quantity">Quantity</string>
+    <string name="hint_username">Username</string>
+    <string name="info">Information</string>
+    <string name="inventory_title">My Inventory</string>
+    <string name="item_added">Item added successfully</string>
+    <string name="item_deleted">Item deleted</string>
+    <string name="label_item_details">Item Details</string>
+    <string name="label_stock_info">Stock Information</string>
+    <string name="login_failed">Invalid username or password</string>
+    <string name="login_footer">Your data is secure and encrypted</string>
+    <string name="login_instruction">Sign in to continue to your inventory</string>
+    <string name="login_subtitle">Track and manage your inventory</string>
+    <string name="login_success">Login successful!</string>
+    <string name="logout">Logout</string>
+    <string name="low">LOW</string>
+    <string name="low_stock">Low Stock</string>
+    <string name="low_stock_alert_desc">Get notified when items run low</string>
+    <string name="low_stock_alerts">Low Stock Alerts</string>
+    <string name="notification_recipient">Notification Recipient</string>
+    <string name="notification_settings">Notification Settings</string>
+    <string name="notification_types">Notification Types</string>
+    <string name="notifications">Notifications</string>
+    <string name="ok">OK</string>
+    <string name="or_divider">OR</string>
+    <string name="permission_denied_message">SMS notifications are disabled. The app will continue to work, but you won\'t receive SMS alerts.</string>
+    <string name="permission_granted">Permission granted</string>
+    <string name="permission_granted_message">You will now receive SMS notifications for inventory alerts.</string>
+    <string name="permission_not_granted">Permission not granted</string>
+    <string name="phone_saved">Phone number saved</string>
+    <string name="save">Save</string>
+    <string name="save_item">Save Item</string>
+    <string name="save_phone_number">Save Phone Number</string>
+    <string name="send_test_sms">Send Test SMS</string>
+    <string name="settings">Settings</string>
+    <string name="sms_info_message">Standard messaging rates may apply. Notifications are sent automatically based on your inventory levels and the settings above.</string>
+    <string name="sms_notifications">SMS Notifications</string>
+    <string name="sms_permission_description">SMS notifications allow you to receive important alerts about your inventory directly to your phone, even when you\'re not using the app.</string>
+    <string name="sms_permission_status">SMS Permission Status</string>
+    <string name="status_indicator">Status Indicator</string>
+    <string name="test_notification_failed">Failed to send notification. Check permissions.</string>
+    <string name="test_notification_sent">Test notification sent!</string>
+    <string name="threshold_helper">Get notified when quantity drops below this</string>
+    <string name="total_items">Total Items</string>
+    <string name="upcoming_events">Upcoming Events</string>
+    <string name="upcoming_events_desc">Reminders for scheduled events</string>
+    <string name="validation_name_required">Item name is required</string>
+    <string name="validation_price_required">Please enter price</string>
+    <string name="validation_quantity_required">Please enter quantity</string>
+    <string name="welcome_back">Welcome Back</string>
+    <style name="AppDialogTheme" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="dialogCornerRadius">16dp</item>
+    </style>
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        
+        <item name="colorSecondary">@color/secondary</item>
+
+        
+        <item name="android:statusBarColor">@color/primary_dark</item>
+
+        
+        <item name="android:colorBackground">@color/background_primary</item>
+        <item name="colorSurface">@color/card_background</item>
+
+        
+        <item name="colorError">@color/error</item>
+
+        
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+</resources>

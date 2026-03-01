@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Inventory Manager</string>
+    <string name="app_logo_description">Inventory Manager Logo</string>
+
+    <!-- Login Screen -->
+    <string name="login_subtitle">Track and manage your inventory</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_instruction">Sign in to continue to your inventory</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_create_account">Create New Account</string>
+    <string name="or_divider">OR</string>
+    <string name="login_footer">Your data is secure and encrypted</string>
+    <string name="login_success">Login successful!</string>
+    <string name="login_failed">Invalid username or password</string>
+    <string name="account_created">Account created successfully!</string>
+    <string name="account_exists">Username already exists</string>
+    <string name="empty_fields">Please fill in all fields</string>
+
+    <!-- Main Inventory Screen -->
+    <string name="inventory_title">My Inventory</string>
+    <string name="total_items">Total Items</string>
+    <string name="low_stock">Low Stock</string>
+    <string name="header_item_name">Item</string>
+    <string name="header_quantity">Qty</string>
+    <string name="header_price">Price</string>
+    <string name="header_action">Action</string>
+    <string name="add_item">Add Item</string>
+    <string name="delete_item">Delete item</string>
+    <string name="low">LOW</string>
+    <string name="empty_inventory">Empty inventory</string>
+    <string name="empty_inventory_title">No Items Yet</string>
+    <string name="empty_inventory_message">Tap the + button below to add your first inventory item</string>
+    <string name="notifications">Notifications</string>
+    <string name="check_stock">Check Low Stock</string>
+
+    <!-- Add/Edit Item Dialog -->
+    <string name="add_new_item">Add New Item</string>
+    <string name="edit_item">Edit Item</string>
+    <string name="add_item_instruction">Enter the details for your inventory item</string>
+    <string name="hint_item_name">Item Name</string>
+    <string name="hint_description">Description (optional)</string>
+    <string name="hint_quantity">Quantity</string>
+    <string name="hint_price">Price</string>
+    <string name="hint_low_stock_threshold">Low Stock Alert Threshold</string>
+    <string name="threshold_helper">Get notified when quantity drops below this</string>
+    <string name="label_item_details">Item Details</string>
+    <string name="label_stock_info">Stock Information</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="save_item">Save Item</string>
+    <string name="item_added">Item added successfully</string>
+    <string name="item_deleted">Item deleted</string>
+    <string name="validation_name_required">Item name is required</string>
+    <string name="validation_quantity_required">Please enter quantity</string>
+    <string name="validation_price_required">Please enter price</string>
+
+    <!-- Delete Confirmation -->
+    <string name="delete_confirmation_title">Delete Item?</string>
+    <string name="delete_confirmation_message">Are you sure you want to delete \"%1$s\"? This action cannot be undone.</string>
+    <string name="delete">Delete</string>
+
+    <!-- SMS Settings Screen -->
+    <string name="notification_settings">Notification Settings</string>
+    <string name="sms_notifications">SMS Notifications</string>
+    <string name="sms_permission_status">SMS Permission Status</string>
+    <string name="status_indicator">Status Indicator</string>
+    <string name="permission_granted">Permission granted</string>
+    <string name="permission_not_granted">Permission not granted</string>
+    <string name="sms_permission_description">SMS notifications allow you to receive important alerts about your inventory directly to your phone, even when you\'re not using the app.</string>
+    <string name="grant_permission">Grant SMS Permission</string>
+    <string name="permission_granted_message">You will now receive SMS notifications for inventory alerts.</string>
+    <string name="permission_denied_message">SMS notifications are disabled. The app will continue to work, but you won\'t receive SMS alerts.</string>
+
+    <!-- Notification Types -->
+    <string name="notification_types">Notification Types</string>
+    <string name="low_stock_alerts">Low Stock Alerts</string>
+    <string name="low_stock_alert_desc">Get notified when items run low</string>
+    <string name="upcoming_events">Upcoming Events</string>
+    <string name="upcoming_events_desc">Reminders for scheduled events</string>
+    <string name="goal_reached">Goal Reached</string>
+    <string name="goal_reached_desc">Celebrate reaching your targets</string>
+
+    <!-- Phone Number -->
+    <string name="notification_recipient">Notification Recipient</string>
+    <string name="hint_phone_number">Phone Number</string>
+    <string name="save_phone_number">Save Phone Number</string>
+    <string name="send_test_sms">Send Test SMS</string>
+    <string name="phone_saved">Phone number saved</string>
+    <string name="test_notification_sent">Test notification sent!</string>
+    <string name="test_notification_failed">Failed to send notification. Check permissions.</string>
+    <string name="enter_phone_number">Please enter a phone number first</string>
+    <string name="info">Information</string>
+    <string name="sms_info_message">Standard messaging rates may apply. Notifications are sent automatically based on your inventory levels and the settings above.</string>
+
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="logout">Logout</string>
+    <string name="settings">Settings</string>
+</resources>

@@ -1,0 +1,201 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!--
+3    AndroidManifest.xml - Application manifest file
+4    
+5    This file declares:
+6    - Application components (Activities)
+7    - Required permissions (SMS)
+8    - Hardware features (telephony)
+9    - App configuration
+10    
+11    SMS Perm Notes:
+12    - SEND_SMS perm is declared for notification feature
+13    - telephony feature is optional (required="false") so app works on tablets
+14    - perm is requested at runtime for Android 6.0+
+15-->
+16<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+17    package="com.inventory.app"
+18    android:versionCode="1"
+19    android:versionName="1.0" >
+20
+21    <uses-sdk
+22        android:minSdkVersion="24"
+23        android:targetSdkVersion="34" />
+24
+25    <!--
+26        Telephony Feature Declaration
+27        - required="false" allows app to install on devices without telephony (tablets)
+28        - SMS feature will simply be disabled on such devices
+29    -->
+30    <uses-feature
+30-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:25:5-27:36
+31        android:name="android.hardware.telephony"
+31-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:26:9-50
+32        android:required="false" />
+32-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:27:9-33
+33
+34    <!--
+35        SMS Permission
+36        - Required for sending low stock alerts via text message
+37        - Requested at runtime; app functions without it if denied
+38    -->
+39    <uses-permission android:name="android.permission.SEND_SMS" />
+39-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:34:5-67
+39-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:34:22-64
+40
+41    <permission
+41-->[androidx.core:core:1.12.0] C:\Users\richm\.gradle\caches\8.13\transforms\750e360b3f044717a54b49bc8416317c\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+42        android:name="com.inventory.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+42-->[androidx.core:core:1.12.0] C:\Users\richm\.gradle\caches\8.13\transforms\750e360b3f044717a54b49bc8416317c\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+43        android:protectionLevel="signature" />
+43-->[androidx.core:core:1.12.0] C:\Users\richm\.gradle\caches\8.13\transforms\750e360b3f044717a54b49bc8416317c\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+44
+45    <uses-permission android:name="com.inventory.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+45-->[androidx.core:core:1.12.0] C:\Users\richm\.gradle\caches\8.13\transforms\750e360b3f044717a54b49bc8416317c\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+45-->[androidx.core:core:1.12.0] C:\Users\richm\.gradle\caches\8.13\transforms\750e360b3f044717a54b49bc8416317c\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+46
+47    <application
+47-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:36:5-82:19
+48        android:allowBackup="true"
+48-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:37:9-35
+49        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+49-->[androidx.core:core:1.12.0] C:\Users\richm\.gradle\caches\8.13\transforms\750e360b3f044717a54b49bc8416317c\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+50        android:dataExtractionRules="@xml/data_extraction_rules"
+50-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:38:9-65
+51        android:debuggable="true"
+52        android:extractNativeLibs="false"
+53        android:fullBackupContent="@xml/backup_rules"
+53-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:39:9-54
+54        android:icon="@drawable/ic_inventory_logo"
+54-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:40:9-51
+55        android:label="@string/app_name"
+55-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:41:9-41
+56        android:roundIcon="@drawable/ic_inventory_logo"
+56-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:42:9-56
+57        android:supportsRtl="true"
+57-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:43:9-35
+58        android:testOnly="true"
+59        android:theme="@style/AppTheme" >
+59-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:44:9-40
+60
+61        <!--
+62            LoginActivity - Main entry point
+63            - Handles user authentication and registration
+64            - Redirects to MainActivity if already logged in
+65        -->
+66        <activity
+66-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:52:9-60:20
+67            android:name="com.inventory.app.activities.LoginActivity"
+67-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:53:13-70
+68            android:exported="true"
+68-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:54:13-36
+69            android:windowSoftInputMode="adjustResize" >
+69-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:55:13-55
+70            <intent-filter>
+70-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:56:13-59:29
+71                <action android:name="android.intent.action.MAIN" />
+71-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:57:17-69
+71-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:57:25-66
+72
+73                <category android:name="android.intent.category.LAUNCHER" />
+73-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:58:17-77
+73-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:58:27-74
+74            </intent-filter>
+75        </activity>
+76
+77        <!--
+78            MainActivity - Inventory grid display
+79            - Shows all inventory items in a RecyclerView
+80            - Provides CRUD operations
+81        -->
+82        <activity
+82-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:67:9-70:87
+83            android:name="com.inventory.app.activities.MainActivity"
+83-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:68:13-69
+84            android:exported="false"
+84-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:69:13-37
+85            android:parentActivityName="com.inventory.app.activities.LoginActivity" />
+85-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:70:13-84
+86
+87        <!--
+88            SmsSettingsActivity - Notification preferences
+89            - Handles SMS permission requests
+90            - Configures notification preferences
+91        -->
+92        <activity
+92-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:77:9-80:86
+93            android:name="com.inventory.app.activities.SmsSettingsActivity"
+93-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:78:13-76
+94            android:exported="false"
+94-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:79:13-37
+95            android:parentActivityName="com.inventory.app.activities.MainActivity" />
+95-->C:\InventoryApp\InventoryApp\app\src\main\AndroidManifest.xml:80:13-83
+96
+97        <provider
+97-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richm\.gradle\caches\8.13\transforms\4c4302c9fa6c48a329b6925658fd093b\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+98            android:name="androidx.startup.InitializationProvider"
+98-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richm\.gradle\caches\8.13\transforms\4c4302c9fa6c48a329b6925658fd093b\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+99            android:authorities="com.inventory.app.androidx-startup"
+99-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richm\.gradle\caches\8.13\transforms\4c4302c9fa6c48a329b6925658fd093b\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+100            android:exported="false" >
+100-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richm\.gradle\caches\8.13\transforms\4c4302c9fa6c48a329b6925658fd093b\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+101            <meta-data
+101-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richm\.gradle\caches\8.13\transforms\4c4302c9fa6c48a329b6925658fd093b\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+102                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+102-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richm\.gradle\caches\8.13\transforms\4c4302c9fa6c48a329b6925658fd093b\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+103                android:value="androidx.startup" />
+103-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richm\.gradle\caches\8.13\transforms\4c4302c9fa6c48a329b6925658fd093b\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+104            <meta-data
+104-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\richm\.gradle\caches\8.13\transforms\490dfdb8835e13dc395b7cb243671fed\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+105                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+105-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\richm\.gradle\caches\8.13\transforms\490dfdb8835e13dc395b7cb243671fed\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+106                android:value="androidx.startup" />
+106-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\richm\.gradle\caches\8.13\transforms\490dfdb8835e13dc395b7cb243671fed\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+107            <meta-data
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+108                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+109                android:value="androidx.startup" />
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+110        </provider>
+111
+112        <receiver
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+113            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+114            android:directBootAware="false"
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+115            android:enabled="true"
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+116            android:exported="true"
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+117            android:permission="android.permission.DUMP" >
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+119                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+120            </intent-filter>
+121            <intent-filter>
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+122                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+123            </intent-filter>
+124            <intent-filter>
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+125                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+126            </intent-filter>
+127            <intent-filter>
+127-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+128                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richm\.gradle\caches\8.13\transforms\0d10b710cbe029f7932288df9d310a2e\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+129            </intent-filter>
+130        </receiver>
+131    </application>
+132
+133</manifest>
